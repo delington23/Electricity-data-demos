@@ -52,7 +52,8 @@ For the live API, first run `set EMBER_API_KEY=your-key` in the same Command Pro
 
 - The saved data is Our World in Data's version. It combines Ember with the Energy Institute's Statistical
   Review, so a revision can come from either source, or from how they are combined.
-- The API does not supply net imports, so the demand balance check runs only on the saved data.
+- The API lists net imports as a series beside the fuels. It is trade, not generation, so it is stored
+  separately and used only to check that demand = generation + net imports.
 - The 1:110m boundaries leave out many small countries. Demo 7 lists them in `07_not_on_map.csv`.
 
 ## Sources
