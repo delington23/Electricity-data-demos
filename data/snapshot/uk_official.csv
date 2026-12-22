@@ -1,0 +1,5 @@
+year,generation_twh,net_imports_twh,demand_twh,source
+2022,325,-5.3,,https://assets.publishing.service.gov.uk/media/6581b267fc07f300128d44b9/Electricity_generation_and_supply_in_Scotland__Wales__Northern_Ireland__and_England__2018_to_2022.pdf
+2023,292.7,23.8,316.8,https://assets.publishing.service.gov.uk/media/66a7da1bce1fd0da7b592f0a/DUKES_2024_Chapter_5.pdf
+2024,285.0,33.4,319.0,https://assets.publishing.service.gov.uk/media/688a28656478525675739051/DUKES_2025_Chapter_5.pdf
+2025,293.6,29.7,323.0,https://assets.publishing.service.gov.uk/media/6aba96e8997a4b2950ccf02c/DUKES_2026_Chapter_5.pdf
