@@ -1,0 +1,47 @@
+name: Run a demo
+on:
+  workflow_dispatch:
+    inputs:
+      demo:
+        description: Which demo to run
+        type: choice
+        default: "all"
+        options: ["all", "1", "2", "3", "4", "5", "6", "7"]
+      source:
+        description: Where the data comes from
+        type: choice
+        default: snapshot
+        options: ["snapshot", "api"]
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run
+        shell: bash
+        env:
+          EMBER_API_KEY: ${{ secrets.EMBER_API_KEY }}
+          DEMO: ${{ inputs.demo }}
+          SOURCE: ${{ inputs.source }}
+        run: |
+          set -o pipefail
+          rm -rf results && mkdir results
+          python demos/run.py "$DEMO" --source "$SOURCE" 2>&1 | tee run.log
+      - name: Show the output on the run page
+        if: always()
+        shell: bash
+        run: |
+          { echo '```'; cat run.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: results
+          path: results/
+          if-no-files-found: ignore
