@@ -12,6 +12,7 @@ get_data = importlib.import_module("01_get_data")
 validate = importlib.import_module("02_validate")
 releases = importlib.import_module("03_compare_releases")
 insight = importlib.import_module("04_insight")
+official = importlib.import_module("08_check_against_official")
 missing = importlib.import_module("05_estimate_missing")
 
 
@@ -64,6 +65,27 @@ def test_small_revisions_are_ignored():
     old = pd.DataFrame({"entity": ["A", "B"], "year": [2024, 2024], "generation_twh": [100.0, 100.0]})
     new = old.assign(generation_twh=[100.5, 110.0])
     assert releases.compare(old, new)[1]["entity"].tolist() == ["B"]
+
+
+def uk_official():
+    return pd.read_csv(ROOT / "data" / "snapshot" / "uk_official.csv")
+
+
+def test_saved_uk_data_agrees_with_government_figures(real):
+    m = official.compare(real[1], uk_official())
+    assert "DIFFERS" not in set(m["result"])
+
+
+def test_wrong_imports_pass_demo_2_but_not_demo_8(real):
+    """The reason demo 8 exists: data can agree with itself and still be wrong."""
+    generation, totals = real[0], real[1].copy()
+    row = (totals["entity"] == "United Kingdom") & (totals["year"] == 2024)
+    totals.loc[row, ["net_imports_twh", "demand_twh"]] -= 10
+    summary, _ = validate.check(generation, totals)
+    assert count(summary, "Demand does not balance") == 0
+    m = official.compare(totals, uk_official())
+    assert set(m[m["result"] == "DIFFERS"]["measure"]) == {"net_imports_twh", "demand_twh"}
+    assert "comes from net imports" in official.conclusion(m)
 
 
 # --- Ember API, using fake replies shaped like its published specification ---
