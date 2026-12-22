@@ -1,0 +1,951 @@
+entity,fuel,twh,year,is_estimate,method
+Afghanistan,Bioenergy,0.0,2025,True,3-year average change
+Afghanistan,Coal,0.03,2025,True,3-year average change
+Afghanistan,Gas,0.0,2025,True,3-year average change
+Afghanistan,Hydro,0.717,2025,True,3-year average change
+Afghanistan,Nuclear,0.0,2025,True,3-year average change
+Afghanistan,Other fossil,0.1,2025,True,3-year average change
+Afghanistan,Other renewables,0.0,2025,True,3-year average change
+Afghanistan,Solar,0.12,2025,True,3-year average change
+Afghanistan,Wind,0.0,2025,True,3-year average change
+Albania,Bioenergy,0.0,2025,True,3-year average change
+Albania,Coal,0.0,2025,True,3-year average change
+Albania,Gas,0.0,2025,True,3-year average change
+Albania,Hydro,7.7,2025,True,3-year average change
+Albania,Nuclear,0.0,2025,True,3-year average change
+Albania,Other fossil,0.0,2025,True,3-year average change
+Albania,Other renewables,0.0,2025,True,3-year average change
+Albania,Solar,0.44,2025,True,3-year average change
+Albania,Wind,0.0,2025,True,3-year average change
+Algeria,Bioenergy,0.0,2025,True,3-year average change
+Algeria,Coal,0.0,2025,True,3-year average change
+Algeria,Gas,98.527,2025,True,3-year average change
+Algeria,Hydro,0.023,2025,True,3-year average change
+Algeria,Nuclear,0.0,2025,True,3-year average change
+Algeria,Other fossil,0.317,2025,True,3-year average change
+Algeria,Other renewables,0.0,2025,True,3-year average change
+Algeria,Solar,1.057,2025,True,3-year average change
+Algeria,Wind,0.023,2025,True,3-year average change
+American Samoa,Bioenergy,0.0,2025,True,3-year average change
+American Samoa,Coal,0.0,2025,True,3-year average change
+American Samoa,Gas,0.0,2025,True,3-year average change
+American Samoa,Hydro,0.0,2025,True,3-year average change
+American Samoa,Nuclear,0.0,2025,True,3-year average change
+American Samoa,Other fossil,0.17,2025,True,3-year average change
+American Samoa,Other renewables,0.0,2025,True,3-year average change
+American Samoa,Solar,0.013,2025,True,3-year average change
+American Samoa,Wind,0.0,2025,True,3-year average change
+Angola,Bioenergy,0.05,2025,True,3-year average change
+Angola,Coal,0.0,2025,True,3-year average change
+Angola,Gas,1.313,2025,True,3-year average change
+Angola,Hydro,10.453,2025,True,3-year average change
+Angola,Nuclear,0.0,2025,True,3-year average change
+Angola,Other fossil,2.773,2025,True,3-year average change
+Angola,Other renewables,0.0,2025,True,3-year average change
+Angola,Solar,0.58,2025,True,3-year average change
+Angola,Wind,0.0,2025,True,3-year average change
+Antigua and Barbuda,Bioenergy,0.0,2025,True,3-year average change
+Antigua and Barbuda,Coal,0.0,2025,True,3-year average change
+Antigua and Barbuda,Gas,0.0,2025,True,3-year average change
+Antigua and Barbuda,Hydro,0.0,2025,True,3-year average change
+Antigua and Barbuda,Nuclear,0.0,2025,True,3-year average change
+Antigua and Barbuda,Other fossil,0.343,2025,True,3-year average change
+Antigua and Barbuda,Other renewables,0.0,2025,True,3-year average change
+Antigua and Barbuda,Solar,0.033,2025,True,3-year average change
+Antigua and Barbuda,Wind,0.0,2025,True,3-year average change
+Aruba,Bioenergy,0.0,2025,True,3-year average change
+Aruba,Coal,0.0,2025,True,3-year average change
+Aruba,Gas,0.0,2025,True,3-year average change
+Aruba,Hydro,0.0,2025,True,3-year average change
+Aruba,Nuclear,0.0,2025,True,3-year average change
+Aruba,Other fossil,0.83,2025,True,3-year average change
+Aruba,Other renewables,0.0,2025,True,3-year average change
+Aruba,Solar,0.03,2025,True,3-year average change
+Aruba,Wind,0.14,2025,True,3-year average change
+Bahamas,Bioenergy,0.0,2025,True,3-year average change
+Bahamas,Coal,0.0,2025,True,3-year average change
+Bahamas,Gas,0.0,2025,True,3-year average change
+Bahamas,Hydro,0.0,2025,True,3-year average change
+Bahamas,Nuclear,0.0,2025,True,3-year average change
+Bahamas,Other fossil,2.297,2025,True,3-year average change
+Bahamas,Other renewables,0.0,2025,True,3-year average change
+Bahamas,Solar,0.023,2025,True,3-year average change
+Bahamas,Wind,0.0,2025,True,3-year average change
+Bahrain,Bioenergy,0.0,2025,True,3-year average change
+Bahrain,Coal,0.0,2025,True,3-year average change
+Bahrain,Gas,39.177,2025,True,3-year average change
+Bahrain,Hydro,0.0,2025,True,3-year average change
+Bahrain,Nuclear,0.0,2025,True,3-year average change
+Bahrain,Other fossil,0.0,2025,True,3-year average change
+Bahrain,Other renewables,0.0,2025,True,3-year average change
+Bahrain,Solar,0.12,2025,True,3-year average change
+Bahrain,Wind,0.0,2025,True,3-year average change
+Barbados,Bioenergy,0.0,2025,True,3-year average change
+Barbados,Coal,0.0,2025,True,3-year average change
+Barbados,Gas,0.033,2025,True,3-year average change
+Barbados,Hydro,0.0,2025,True,3-year average change
+Barbados,Nuclear,0.0,2025,True,3-year average change
+Barbados,Other fossil,0.987,2025,True,3-year average change
+Barbados,Other renewables,0.0,2025,True,3-year average change
+Barbados,Solar,0.107,2025,True,3-year average change
+Barbados,Wind,0.0,2025,True,3-year average change
+Belize,Bioenergy,0.167,2025,True,3-year average change
+Belize,Coal,0.0,2025,True,3-year average change
+Belize,Gas,0.0,2025,True,3-year average change
+Belize,Hydro,0.267,2025,True,3-year average change
+Belize,Nuclear,0.0,2025,True,3-year average change
+Belize,Other fossil,0.063,2025,True,3-year average change
+Belize,Other renewables,0.0,2025,True,3-year average change
+Belize,Solar,0.01,2025,True,3-year average change
+Belize,Wind,0.0,2025,True,3-year average change
+Benin,Bioenergy,0.0,2025,True,3-year average change
+Benin,Coal,0.0,2025,True,3-year average change
+Benin,Gas,0.677,2025,True,3-year average change
+Benin,Hydro,0.0,2025,True,3-year average change
+Benin,Nuclear,0.0,2025,True,3-year average change
+Benin,Other fossil,0.247,2025,True,3-year average change
+Benin,Other renewables,0.0,2025,True,3-year average change
+Benin,Solar,0.047,2025,True,3-year average change
+Benin,Wind,0.0,2025,True,3-year average change
+Bermuda,Bioenergy,0.01,2025,True,3-year average change
+Bermuda,Coal,0.0,2025,True,3-year average change
+Bermuda,Gas,0.0,2025,True,3-year average change
+Bermuda,Hydro,0.0,2025,True,3-year average change
+Bermuda,Nuclear,0.0,2025,True,3-year average change
+Bermuda,Other fossil,0.607,2025,True,3-year average change
+Bermuda,Other renewables,0.0,2025,True,3-year average change
+Bermuda,Solar,0.0,2025,True,3-year average change
+Bermuda,Wind,0.0,2025,True,3-year average change
+Bhutan,Bioenergy,0.0,2025,True,3-year average change
+Bhutan,Coal,0.0,2025,True,3-year average change
+Bhutan,Gas,0.0,2025,True,3-year average change
+Bhutan,Hydro,11.06,2025,True,3-year average change
+Bhutan,Nuclear,0.0,2025,True,3-year average change
+Bhutan,Other fossil,0.0,2025,True,3-year average change
+Bhutan,Other renewables,0.0,2025,True,3-year average change
+Bhutan,Solar,0.0,2025,True,3-year average change
+Bhutan,Wind,0.0,2025,True,3-year average change
+Botswana,Bioenergy,0.0,2025,True,3-year average change
+Botswana,Coal,3.697,2025,True,3-year average change
+Botswana,Gas,0.0,2025,True,3-year average change
+Botswana,Hydro,0.0,2025,True,3-year average change
+Botswana,Nuclear,0.0,2025,True,3-year average change
+Botswana,Other fossil,0.037,2025,True,3-year average change
+Botswana,Other renewables,0.0,2025,True,3-year average change
+Botswana,Solar,0.01,2025,True,3-year average change
+Botswana,Wind,0.0,2025,True,3-year average change
+Brunei,Bioenergy,0.0,2025,True,3-year average change
+Brunei,Coal,1.053,2025,True,3-year average change
+Brunei,Gas,4.393,2025,True,3-year average change
+Brunei,Hydro,0.0,2025,True,3-year average change
+Brunei,Nuclear,0.0,2025,True,3-year average change
+Brunei,Other fossil,0.053,2025,True,3-year average change
+Brunei,Other renewables,0.0,2025,True,3-year average change
+Brunei,Solar,0.013,2025,True,3-year average change
+Brunei,Wind,0.0,2025,True,3-year average change
+Burkina Faso,Bioenergy,0.09,2025,True,3-year average change
+Burkina Faso,Coal,0.0,2025,True,3-year average change
+Burkina Faso,Gas,0.0,2025,True,3-year average change
+Burkina Faso,Hydro,0.077,2025,True,3-year average change
+Burkina Faso,Nuclear,0.0,2025,True,3-year average change
+Burkina Faso,Other fossil,1.4,2025,True,3-year average change
+Burkina Faso,Other renewables,0.0,2025,True,3-year average change
+Burkina Faso,Solar,0.117,2025,True,3-year average change
+Burkina Faso,Wind,0.0,2025,True,3-year average change
+Burundi,Bioenergy,0.01,2025,True,3-year average change
+Burundi,Coal,0.0,2025,True,3-year average change
+Burundi,Gas,0.0,2025,True,3-year average change
+Burundi,Hydro,0.393,2025,True,3-year average change
+Burundi,Nuclear,0.0,2025,True,3-year average change
+Burundi,Other fossil,0.12,2025,True,3-year average change
+Burundi,Other renewables,0.0,2025,True,3-year average change
+Burundi,Solar,0.0,2025,True,3-year average change
+Burundi,Wind,0.0,2025,True,3-year average change
+Cameroon,Bioenergy,0.04,2025,True,3-year average change
+Cameroon,Coal,0.0,2025,True,3-year average change
+Cameroon,Gas,1.37,2025,True,3-year average change
+Cameroon,Hydro,5.23,2025,True,3-year average change
+Cameroon,Nuclear,0.0,2025,True,3-year average change
+Cameroon,Other fossil,0.19,2025,True,3-year average change
+Cameroon,Other renewables,0.0,2025,True,3-year average change
+Cameroon,Solar,0.047,2025,True,3-year average change
+Cameroon,Wind,0.0,2025,True,3-year average change
+Cape Verde,Bioenergy,0.0,2025,True,3-year average change
+Cape Verde,Coal,0.0,2025,True,3-year average change
+Cape Verde,Gas,0.0,2025,True,3-year average change
+Cape Verde,Hydro,0.0,2025,True,3-year average change
+Cape Verde,Nuclear,0.0,2025,True,3-year average change
+Cape Verde,Other fossil,0.363,2025,True,3-year average change
+Cape Verde,Other renewables,0.0,2025,True,3-year average change
+Cape Verde,Solar,0.103,2025,True,3-year average change
+Cape Verde,Wind,0.083,2025,True,3-year average change
+Cayman Islands,Bioenergy,0.0,2025,True,3-year average change
+Cayman Islands,Coal,0.0,2025,True,3-year average change
+Cayman Islands,Gas,0.0,2025,True,3-year average change
+Cayman Islands,Hydro,0.0,2025,True,3-year average change
+Cayman Islands,Nuclear,0.0,2025,True,3-year average change
+Cayman Islands,Other fossil,0.68,2025,True,3-year average change
+Cayman Islands,Other renewables,0.0,2025,True,3-year average change
+Cayman Islands,Solar,0.033,2025,True,3-year average change
+Cayman Islands,Wind,0.0,2025,True,3-year average change
+Chad,Bioenergy,0.01,2025,True,3-year average change
+Chad,Coal,0.0,2025,True,3-year average change
+Chad,Gas,0.0,2025,True,3-year average change
+Chad,Hydro,0.0,2025,True,3-year average change
+Chad,Nuclear,0.0,2025,True,3-year average change
+Chad,Other fossil,0.33,2025,True,3-year average change
+Chad,Other renewables,0.0,2025,True,3-year average change
+Chad,Solar,0.0,2025,True,3-year average change
+Chad,Wind,0.01,2025,True,3-year average change
+Congo,Bioenergy,0.03,2025,True,3-year average change
+Congo,Coal,0.0,2025,True,3-year average change
+Congo,Gas,4.43,2025,True,3-year average change
+Congo,Hydro,1.117,2025,True,3-year average change
+Congo,Nuclear,0.0,2025,True,3-year average change
+Congo,Other fossil,0.32,2025,True,3-year average change
+Congo,Other renewables,0.0,2025,True,3-year average change
+Congo,Solar,0.013,2025,True,3-year average change
+Congo,Wind,0.0,2025,True,3-year average change
+Cook Islands,Bioenergy,0.0,2025,True,3-year average change
+Cook Islands,Coal,0.0,2025,True,3-year average change
+Cook Islands,Gas,0.0,2025,True,3-year average change
+Cook Islands,Hydro,0.0,2025,True,3-year average change
+Cook Islands,Nuclear,0.0,2025,True,3-year average change
+Cook Islands,Other fossil,0.02,2025,True,3-year average change
+Cook Islands,Other renewables,0.0,2025,True,3-year average change
+Cook Islands,Solar,0.02,2025,True,3-year average change
+Cook Islands,Wind,0.0,2025,True,3-year average change
+Cote d'Ivoire,Bioenergy,0.107,2025,True,3-year average change
+Cote d'Ivoire,Coal,0.0,2025,True,3-year average change
+Cote d'Ivoire,Gas,7.327,2025,True,3-year average change
+Cote d'Ivoire,Hydro,3.13,2025,True,3-year average change
+Cote d'Ivoire,Nuclear,0.0,2025,True,3-year average change
+Cote d'Ivoire,Other fossil,0.02,2025,True,3-year average change
+Cote d'Ivoire,Other renewables,0.0,2025,True,3-year average change
+Cote d'Ivoire,Solar,0.02,2025,True,3-year average change
+Cote d'Ivoire,Wind,0.0,2025,True,3-year average change
+Cuba,Bioenergy,0.323,2025,True,3-year average change
+Cuba,Coal,0.0,2025,True,3-year average change
+Cuba,Gas,3.007,2025,True,3-year average change
+Cuba,Hydro,0.12,2025,True,3-year average change
+Cuba,Nuclear,0.0,2025,True,3-year average change
+Cuba,Other fossil,16.18,2025,True,3-year average change
+Cuba,Other renewables,0.0,2025,True,3-year average change
+Cuba,Solar,0.247,2025,True,3-year average change
+Cuba,Wind,0.087,2025,True,3-year average change
+Democratic Republic of Congo,Bioenergy,0.01,2025,True,3-year average change
+Democratic Republic of Congo,Coal,0.0,2025,True,3-year average change
+Democratic Republic of Congo,Gas,0.0,2025,True,3-year average change
+Democratic Republic of Congo,Hydro,13.49,2025,True,3-year average change
+Democratic Republic of Congo,Nuclear,0.0,2025,True,3-year average change
+Democratic Republic of Congo,Other fossil,0.0,2025,True,3-year average change
+Democratic Republic of Congo,Other renewables,0.0,2025,True,3-year average change
+Democratic Republic of Congo,Solar,2.997,2025,True,3-year average change
+Democratic Republic of Congo,Wind,0.0,2025,True,3-year average change
+Djibouti,Bioenergy,0.0,2025,True,3-year average change
+Djibouti,Coal,0.0,2025,True,3-year average change
+Djibouti,Gas,0.0,2025,True,3-year average change
+Djibouti,Hydro,0.0,2025,True,3-year average change
+Djibouti,Nuclear,0.0,2025,True,3-year average change
+Djibouti,Other fossil,0.13,2025,True,3-year average change
+Djibouti,Other renewables,0.0,2025,True,3-year average change
+Djibouti,Solar,0.0,2025,True,3-year average change
+Djibouti,Wind,0.07,2025,True,3-year average change
+East Timor,Bioenergy,0.0,2025,True,3-year average change
+East Timor,Coal,0.0,2025,True,3-year average change
+East Timor,Gas,0.0,2025,True,3-year average change
+East Timor,Hydro,0.0,2025,True,3-year average change
+East Timor,Nuclear,0.0,2025,True,3-year average change
+East Timor,Other fossil,0.51,2025,True,3-year average change
+East Timor,Other renewables,0.0,2025,True,3-year average change
+East Timor,Solar,0.0,2025,True,3-year average change
+East Timor,Wind,0.0,2025,True,3-year average change
+Equatorial Guinea,Bioenergy,0.0,2025,True,3-year average change
+Equatorial Guinea,Coal,0.0,2025,True,3-year average change
+Equatorial Guinea,Gas,1.123,2025,True,3-year average change
+Equatorial Guinea,Hydro,0.377,2025,True,3-year average change
+Equatorial Guinea,Nuclear,0.0,2025,True,3-year average change
+Equatorial Guinea,Other fossil,0.01,2025,True,3-year average change
+Equatorial Guinea,Other renewables,0.0,2025,True,3-year average change
+Equatorial Guinea,Solar,0.0,2025,True,3-year average change
+Equatorial Guinea,Wind,0.0,2025,True,3-year average change
+Eritrea,Bioenergy,0.0,2025,True,3-year average change
+Eritrea,Coal,0.0,2025,True,3-year average change
+Eritrea,Gas,0.0,2025,True,3-year average change
+Eritrea,Hydro,0.0,2025,True,3-year average change
+Eritrea,Nuclear,0.0,2025,True,3-year average change
+Eritrea,Other fossil,0.41,2025,True,3-year average change
+Eritrea,Other renewables,0.0,2025,True,3-year average change
+Eritrea,Solar,0.05,2025,True,3-year average change
+Eritrea,Wind,0.0,2025,True,3-year average change
+Eswatini,Bioenergy,0.213,2025,True,3-year average change
+Eswatini,Coal,0.02,2025,True,3-year average change
+Eswatini,Gas,0.0,2025,True,3-year average change
+Eswatini,Hydro,0.38,2025,True,3-year average change
+Eswatini,Nuclear,0.0,2025,True,3-year average change
+Eswatini,Other fossil,0.0,2025,True,3-year average change
+Eswatini,Other renewables,0.0,2025,True,3-year average change
+Eswatini,Solar,0.03,2025,True,3-year average change
+Eswatini,Wind,0.0,2025,True,3-year average change
+Fiji,Bioenergy,0.127,2025,True,3-year average change
+Fiji,Coal,0.0,2025,True,3-year average change
+Fiji,Gas,0.0,2025,True,3-year average change
+Fiji,Hydro,0.617,2025,True,3-year average change
+Fiji,Nuclear,0.0,2025,True,3-year average change
+Fiji,Other fossil,0.427,2025,True,3-year average change
+Fiji,Other renewables,0.0,2025,True,3-year average change
+Fiji,Solar,0.01,2025,True,3-year average change
+Fiji,Wind,0.0,2025,True,3-year average change
+French Polynesia,Bioenergy,0.0,2025,True,3-year average change
+French Polynesia,Coal,0.0,2025,True,3-year average change
+French Polynesia,Gas,0.0,2025,True,3-year average change
+French Polynesia,Hydro,0.207,2025,True,3-year average change
+French Polynesia,Nuclear,0.0,2025,True,3-year average change
+French Polynesia,Other fossil,0.47,2025,True,3-year average change
+French Polynesia,Other renewables,0.0,2025,True,3-year average change
+French Polynesia,Solar,0.063,2025,True,3-year average change
+French Polynesia,Wind,0.0,2025,True,3-year average change
+Gabon,Bioenergy,0.01,2025,True,3-year average change
+Gabon,Coal,0.0,2025,True,3-year average change
+Gabon,Gas,1.163,2025,True,3-year average change
+Gabon,Hydro,0.757,2025,True,3-year average change
+Gabon,Nuclear,0.0,2025,True,3-year average change
+Gabon,Other fossil,0.55,2025,True,3-year average change
+Gabon,Other renewables,0.0,2025,True,3-year average change
+Gabon,Solar,0.0,2025,True,3-year average change
+Gabon,Wind,0.0,2025,True,3-year average change
+Gambia,Bioenergy,0.0,2025,True,3-year average change
+Gambia,Coal,0.0,2025,True,3-year average change
+Gambia,Gas,0.0,2025,True,3-year average change
+Gambia,Hydro,0.0,2025,True,3-year average change
+Gambia,Nuclear,0.0,2025,True,3-year average change
+Gambia,Other fossil,0.513,2025,True,3-year average change
+Gambia,Other renewables,0.0,2025,True,3-year average change
+Gambia,Solar,0.0,2025,True,3-year average change
+Gambia,Wind,0.0,2025,True,3-year average change
+Ghana,Bioenergy,0.02,2025,True,3-year average change
+Ghana,Coal,0.0,2025,True,3-year average change
+Ghana,Gas,15.28,2025,True,3-year average change
+Ghana,Hydro,8.957,2025,True,3-year average change
+Ghana,Nuclear,0.0,2025,True,3-year average change
+Ghana,Other fossil,0.56,2025,True,3-year average change
+Ghana,Other renewables,0.0,2025,True,3-year average change
+Ghana,Solar,0.183,2025,True,3-year average change
+Ghana,Wind,0.0,2025,True,3-year average change
+Gibraltar,Bioenergy,0.0,2025,True,3-year average change
+Gibraltar,Coal,0.0,2025,True,3-year average change
+Gibraltar,Gas,0.163,2025,True,3-year average change
+Gibraltar,Hydro,0.0,2025,True,3-year average change
+Gibraltar,Nuclear,0.0,2025,True,3-year average change
+Gibraltar,Other fossil,0.053,2025,True,3-year average change
+Gibraltar,Other renewables,0.0,2025,True,3-year average change
+Gibraltar,Solar,0.0,2025,True,3-year average change
+Gibraltar,Wind,0.0,2025,True,3-year average change
+Greenland,Bioenergy,0.04,2025,True,3-year average change
+Greenland,Coal,0.0,2025,True,3-year average change
+Greenland,Gas,0.0,2025,True,3-year average change
+Greenland,Hydro,0.483,2025,True,3-year average change
+Greenland,Nuclear,0.0,2025,True,3-year average change
+Greenland,Other fossil,0.107,2025,True,3-year average change
+Greenland,Other renewables,0.0,2025,True,3-year average change
+Greenland,Solar,0.0,2025,True,3-year average change
+Greenland,Wind,0.0,2025,True,3-year average change
+Grenada,Bioenergy,0.0,2025,True,3-year average change
+Grenada,Coal,0.0,2025,True,3-year average change
+Grenada,Gas,0.0,2025,True,3-year average change
+Grenada,Hydro,0.0,2025,True,3-year average change
+Grenada,Nuclear,0.0,2025,True,3-year average change
+Grenada,Other fossil,0.243,2025,True,3-year average change
+Grenada,Other renewables,0.0,2025,True,3-year average change
+Grenada,Solar,0.0,2025,True,3-year average change
+Grenada,Wind,0.0,2025,True,3-year average change
+Guam,Bioenergy,0.0,2025,True,3-year average change
+Guam,Coal,0.0,2025,True,3-year average change
+Guam,Gas,0.0,2025,True,3-year average change
+Guam,Hydro,0.0,2025,True,3-year average change
+Guam,Nuclear,0.0,2025,True,3-year average change
+Guam,Other fossil,1.713,2025,True,3-year average change
+Guam,Other renewables,0.0,2025,True,3-year average change
+Guam,Solar,0.187,2025,True,3-year average change
+Guam,Wind,0.0,2025,True,3-year average change
+Guatemala,Bioenergy,3.383,2025,True,3-year average change
+Guatemala,Coal,2.22,2025,True,3-year average change
+Guatemala,Gas,0.0,2025,True,3-year average change
+Guatemala,Hydro,6.18,2025,True,3-year average change
+Guatemala,Nuclear,0.0,2025,True,3-year average change
+Guatemala,Other fossil,3.083,2025,True,3-year average change
+Guatemala,Other renewables,0.35,2025,True,3-year average change
+Guatemala,Solar,0.297,2025,True,3-year average change
+Guatemala,Wind,0.387,2025,True,3-year average change
+Guinea,Bioenergy,0.0,2025,True,3-year average change
+Guinea,Coal,0.0,2025,True,3-year average change
+Guinea,Gas,0.0,2025,True,3-year average change
+Guinea,Hydro,3.12,2025,True,3-year average change
+Guinea,Nuclear,0.0,2025,True,3-year average change
+Guinea,Other fossil,1.007,2025,True,3-year average change
+Guinea,Other renewables,0.0,2025,True,3-year average change
+Guinea,Solar,0.033,2025,True,3-year average change
+Guinea,Wind,0.0,2025,True,3-year average change
+Guinea-Bissau,Bioenergy,0.0,2025,True,3-year average change
+Guinea-Bissau,Coal,0.0,2025,True,3-year average change
+Guinea-Bissau,Gas,0.0,2025,True,3-year average change
+Guinea-Bissau,Hydro,0.0,2025,True,3-year average change
+Guinea-Bissau,Nuclear,0.0,2025,True,3-year average change
+Guinea-Bissau,Other fossil,0.08,2025,True,3-year average change
+Guinea-Bissau,Other renewables,0.0,2025,True,3-year average change
+Guinea-Bissau,Solar,0.0,2025,True,3-year average change
+Guinea-Bissau,Wind,0.0,2025,True,3-year average change
+Guyana,Bioenergy,0.017,2025,True,3-year average change
+Guyana,Coal,0.0,2025,True,3-year average change
+Guyana,Gas,0.013,2025,True,3-year average change
+Guyana,Hydro,0.0,2025,True,3-year average change
+Guyana,Nuclear,0.0,2025,True,3-year average change
+Guyana,Other fossil,1.407,2025,True,3-year average change
+Guyana,Other renewables,0.0,2025,True,3-year average change
+Guyana,Solar,0.023,2025,True,3-year average change
+Guyana,Wind,0.0,2025,True,3-year average change
+Haiti,Bioenergy,0.0,2025,True,3-year average change
+Haiti,Coal,0.0,2025,True,3-year average change
+Haiti,Gas,0.0,2025,True,3-year average change
+Haiti,Hydro,0.17,2025,True,3-year average change
+Haiti,Nuclear,0.0,2025,True,3-year average change
+Haiti,Other fossil,0.633,2025,True,3-year average change
+Haiti,Other renewables,0.0,2025,True,3-year average change
+Haiti,Solar,0.0,2025,True,3-year average change
+Haiti,Wind,0.0,2025,True,3-year average change
+Honduras,Bioenergy,0.853,2025,True,3-year average change
+Honduras,Coal,0.06,2025,True,3-year average change
+Honduras,Gas,0.0,2025,True,3-year average change
+Honduras,Hydro,3.81,2025,True,3-year average change
+Honduras,Nuclear,0.0,2025,True,3-year average change
+Honduras,Other fossil,5.923,2025,True,3-year average change
+Honduras,Other renewables,0.35,2025,True,3-year average change
+Honduras,Solar,1.193,2025,True,3-year average change
+Honduras,Wind,0.743,2025,True,3-year average change
+Hong Kong,Bioenergy,0.167,2025,True,3-year average change
+Hong Kong,Coal,12.3,2025,True,3-year average change
+Hong Kong,Gas,24.58,2025,True,3-year average change
+Hong Kong,Hydro,0.0,2025,True,3-year average change
+Hong Kong,Nuclear,0.0,2025,True,3-year average change
+Hong Kong,Other fossil,0.533,2025,True,3-year average change
+Hong Kong,Other renewables,0.0,2025,True,3-year average change
+Hong Kong,Solar,0.267,2025,True,3-year average change
+Hong Kong,Wind,0.0,2025,True,3-year average change
+Iceland,Bioenergy,0.0,2025,True,3-year average change
+Iceland,Coal,0.0,2025,True,3-year average change
+Iceland,Gas,0.0,2025,True,3-year average change
+Iceland,Hydro,13.42,2025,True,3-year average change
+Iceland,Nuclear,0.0,2025,True,3-year average change
+Iceland,Other fossil,0.0,2025,True,3-year average change
+Iceland,Other renewables,5.493,2025,True,3-year average change
+Iceland,Solar,0.013,2025,True,3-year average change
+Iceland,Wind,0.01,2025,True,3-year average change
+Indonesia,Bioenergy,23.453,2025,True,3-year average change
+Indonesia,Coal,241.253,2025,True,3-year average change
+Indonesia,Gas,72.863,2025,True,3-year average change
+Indonesia,Hydro,28.153,2025,True,3-year average change
+Indonesia,Nuclear,0.0,2025,True,3-year average change
+Indonesia,Other fossil,7.27,2025,True,3-year average change
+Indonesia,Other renewables,17.057,2025,True,3-year average change
+Indonesia,Solar,1.737,2025,True,3-year average change
+Indonesia,Wind,0.48,2025,True,3-year average change
+Iraq,Bioenergy,0.0,2025,True,3-year average change
+Iraq,Coal,0.0,2025,True,3-year average change
+Iraq,Gas,82.11,2025,True,3-year average change
+Iraq,Hydro,1.55,2025,True,3-year average change
+Iraq,Nuclear,0.0,2025,True,3-year average change
+Iraq,Other fossil,75.38,2025,True,3-year average change
+Iraq,Other renewables,0.0,2025,True,3-year average change
+Iraq,Solar,0.447,2025,True,3-year average change
+Iraq,Wind,0.0,2025,True,3-year average change
+Jamaica,Bioenergy,0.063,2025,True,3-year average change
+Jamaica,Coal,0.0,2025,True,3-year average change
+Jamaica,Gas,2.887,2025,True,3-year average change
+Jamaica,Hydro,0.113,2025,True,3-year average change
+Jamaica,Nuclear,0.0,2025,True,3-year average change
+Jamaica,Other fossil,1.59,2025,True,3-year average change
+Jamaica,Other renewables,0.0,2025,True,3-year average change
+Jamaica,Solar,0.157,2025,True,3-year average change
+Jamaica,Wind,0.3,2025,True,3-year average change
+Jordan,Bioenergy,0.0,2025,True,3-year average change
+Jordan,Coal,0.0,2025,True,3-year average change
+Jordan,Gas,14.387,2025,True,3-year average change
+Jordan,Hydro,0.02,2025,True,3-year average change
+Jordan,Nuclear,0.0,2025,True,3-year average change
+Jordan,Other fossil,4.09,2025,True,3-year average change
+Jordan,Other renewables,0.0,2025,True,3-year average change
+Jordan,Solar,4.143,2025,True,3-year average change
+Jordan,Wind,1.8,2025,True,3-year average change
+Kiribati,Bioenergy,0.0,2025,True,3-year average change
+Kiribati,Coal,0.0,2025,True,3-year average change
+Kiribati,Gas,0.0,2025,True,3-year average change
+Kiribati,Hydro,0.0,2025,True,3-year average change
+Kiribati,Nuclear,0.0,2025,True,3-year average change
+Kiribati,Other fossil,0.03,2025,True,3-year average change
+Kiribati,Other renewables,0.0,2025,True,3-year average change
+Kiribati,Solar,0.01,2025,True,3-year average change
+Kiribati,Wind,0.0,2025,True,3-year average change
+Laos,Bioenergy,0.037,2025,True,3-year average change
+Laos,Coal,12.28,2025,True,3-year average change
+Laos,Gas,0.0,2025,True,3-year average change
+Laos,Hydro,42.367,2025,True,3-year average change
+Laos,Nuclear,0.0,2025,True,3-year average change
+Laos,Other fossil,0.0,2025,True,3-year average change
+Laos,Other renewables,0.0,2025,True,3-year average change
+Laos,Solar,0.097,2025,True,3-year average change
+Laos,Wind,0.0,2025,True,3-year average change
+Lebanon,Bioenergy,0.03,2025,True,3-year average change
+Lebanon,Coal,0.0,2025,True,3-year average change
+Lebanon,Gas,0.0,2025,True,3-year average change
+Lebanon,Hydro,0.73,2025,True,3-year average change
+Lebanon,Nuclear,0.0,2025,True,3-year average change
+Lebanon,Other fossil,0.873,2025,True,3-year average change
+Lebanon,Other renewables,0.0,2025,True,3-year average change
+Lebanon,Solar,2.03,2025,True,3-year average change
+Lebanon,Wind,0.01,2025,True,3-year average change
+Lesotho,Bioenergy,0.0,2025,True,3-year average change
+Lesotho,Coal,0.0,2025,True,3-year average change
+Lesotho,Gas,0.0,2025,True,3-year average change
+Lesotho,Hydro,0.0,2025,True,3-year average change
+Lesotho,Nuclear,0.0,2025,True,3-year average change
+Lesotho,Other fossil,0.0,2025,True,3-year average change
+Lesotho,Other renewables,0.0,2025,True,3-year average change
+Lesotho,Solar,0.0,2025,True,3-year average change
+Lesotho,Wind,0.0,2025,True,3-year average change
+Liberia,Bioenergy,0.0,2025,True,3-year average change
+Liberia,Coal,0.0,2025,True,3-year average change
+Liberia,Gas,0.0,2025,True,3-year average change
+Liberia,Hydro,0.357,2025,True,3-year average change
+Liberia,Nuclear,0.0,2025,True,3-year average change
+Liberia,Other fossil,0.263,2025,True,3-year average change
+Liberia,Other renewables,0.0,2025,True,3-year average change
+Liberia,Solar,0.013,2025,True,3-year average change
+Liberia,Wind,0.0,2025,True,3-year average change
+Libya,Bioenergy,0.0,2025,True,3-year average change
+Libya,Coal,0.0,2025,True,3-year average change
+Libya,Gas,25.503,2025,True,3-year average change
+Libya,Hydro,0.0,2025,True,3-year average change
+Libya,Nuclear,0.0,2025,True,3-year average change
+Libya,Other fossil,9.01,2025,True,3-year average change
+Libya,Other renewables,0.0,2025,True,3-year average change
+Libya,Solar,0.01,2025,True,3-year average change
+Libya,Wind,0.0,2025,True,3-year average change
+Macao,Bioenergy,0.25,2025,True,3-year average change
+Macao,Coal,0.0,2025,True,3-year average change
+Macao,Gas,0.57,2025,True,3-year average change
+Macao,Hydro,0.0,2025,True,3-year average change
+Macao,Nuclear,0.0,2025,True,3-year average change
+Macao,Other fossil,0.053,2025,True,3-year average change
+Macao,Other renewables,0.0,2025,True,3-year average change
+Macao,Solar,0.0,2025,True,3-year average change
+Macao,Wind,0.0,2025,True,3-year average change
+Madagascar,Bioenergy,0.03,2025,True,3-year average change
+Madagascar,Coal,0.51,2025,True,3-year average change
+Madagascar,Gas,0.0,2025,True,3-year average change
+Madagascar,Hydro,0.943,2025,True,3-year average change
+Madagascar,Nuclear,0.0,2025,True,3-year average change
+Madagascar,Other fossil,0.793,2025,True,3-year average change
+Madagascar,Other renewables,0.0,2025,True,3-year average change
+Madagascar,Solar,0.12,2025,True,3-year average change
+Madagascar,Wind,0.0,2025,True,3-year average change
+Malawi,Bioenergy,0.05,2025,True,3-year average change
+Malawi,Coal,0.0,2025,True,3-year average change
+Malawi,Gas,0.0,2025,True,3-year average change
+Malawi,Hydro,1.69,2025,True,3-year average change
+Malawi,Nuclear,0.0,2025,True,3-year average change
+Malawi,Other fossil,0.08,2025,True,3-year average change
+Malawi,Other renewables,0.0,2025,True,3-year average change
+Malawi,Solar,0.01,2025,True,3-year average change
+Malawi,Wind,0.0,2025,True,3-year average change
+Maldives,Bioenergy,0.0,2025,True,3-year average change
+Maldives,Coal,0.0,2025,True,3-year average change
+Maldives,Gas,0.0,2025,True,3-year average change
+Maldives,Hydro,0.0,2025,True,3-year average change
+Maldives,Nuclear,0.0,2025,True,3-year average change
+Maldives,Other fossil,0.79,2025,True,3-year average change
+Maldives,Other renewables,0.0,2025,True,3-year average change
+Maldives,Solar,0.063,2025,True,3-year average change
+Maldives,Wind,0.0,2025,True,3-year average change
+Mali,Bioenergy,0.07,2025,True,3-year average change
+Mali,Coal,0.0,2025,True,3-year average change
+Mali,Gas,0.0,2025,True,3-year average change
+Mali,Hydro,0.783,2025,True,3-year average change
+Mali,Nuclear,0.0,2025,True,3-year average change
+Mali,Other fossil,5.6,2025,True,3-year average change
+Mali,Other renewables,0.0,2025,True,3-year average change
+Mali,Solar,0.18,2025,True,3-year average change
+Mali,Wind,0.0,2025,True,3-year average change
+Mauritania,Bioenergy,0.0,2025,True,3-year average change
+Mauritania,Coal,0.0,2025,True,3-year average change
+Mauritania,Gas,0.0,2025,True,3-year average change
+Mauritania,Hydro,0.21,2025,True,3-year average change
+Mauritania,Nuclear,0.0,2025,True,3-year average change
+Mauritania,Other fossil,1.757,2025,True,3-year average change
+Mauritania,Other renewables,0.0,2025,True,3-year average change
+Mauritania,Solar,0.167,2025,True,3-year average change
+Mauritania,Wind,0.1,2025,True,3-year average change
+Mauritius,Bioenergy,0.303,2025,True,3-year average change
+Mauritius,Coal,1.37,2025,True,3-year average change
+Mauritius,Gas,0.0,2025,True,3-year average change
+Mauritius,Hydro,0.11,2025,True,3-year average change
+Mauritius,Nuclear,0.0,2025,True,3-year average change
+Mauritius,Other fossil,1.58,2025,True,3-year average change
+Mauritius,Other renewables,0.0,2025,True,3-year average change
+Mauritius,Solar,0.177,2025,True,3-year average change
+Mauritius,Wind,0.01,2025,True,3-year average change
+Montserrat,Bioenergy,0.0,2025,True,3-year average change
+Montserrat,Coal,0.0,2025,True,3-year average change
+Montserrat,Gas,0.0,2025,True,3-year average change
+Montserrat,Hydro,0.0,2025,True,3-year average change
+Montserrat,Nuclear,0.0,2025,True,3-year average change
+Montserrat,Other fossil,0.01,2025,True,3-year average change
+Montserrat,Other renewables,0.0,2025,True,3-year average change
+Montserrat,Solar,0.0,2025,True,3-year average change
+Montserrat,Wind,0.0,2025,True,3-year average change
+Mozambique,Bioenergy,0.137,2025,True,3-year average change
+Mozambique,Coal,0.0,2025,True,3-year average change
+Mozambique,Gas,3.16,2025,True,3-year average change
+Mozambique,Hydro,16.577,2025,True,3-year average change
+Mozambique,Nuclear,0.0,2025,True,3-year average change
+Mozambique,Other fossil,0.143,2025,True,3-year average change
+Mozambique,Other renewables,0.0,2025,True,3-year average change
+Mozambique,Solar,0.083,2025,True,3-year average change
+Mozambique,Wind,0.0,2025,True,3-year average change
+Myanmar,Bioenergy,0.273,2025,True,3-year average change
+Myanmar,Coal,0.893,2025,True,3-year average change
+Myanmar,Gas,10.707,2025,True,3-year average change
+Myanmar,Hydro,10.163,2025,True,3-year average change
+Myanmar,Nuclear,0.0,2025,True,3-year average change
+Myanmar,Other fossil,0.12,2025,True,3-year average change
+Myanmar,Other renewables,0.0,2025,True,3-year average change
+Myanmar,Solar,0.13,2025,True,3-year average change
+Myanmar,Wind,0.0,2025,True,3-year average change
+Namibia,Bioenergy,0.0,2025,True,3-year average change
+Namibia,Coal,0.04,2025,True,3-year average change
+Namibia,Gas,0.0,2025,True,3-year average change
+Namibia,Hydro,1.01,2025,True,3-year average change
+Namibia,Nuclear,0.0,2025,True,3-year average change
+Namibia,Other fossil,0.0,2025,True,3-year average change
+Namibia,Other renewables,0.0,2025,True,3-year average change
+Namibia,Solar,0.613,2025,True,3-year average change
+Namibia,Wind,0.02,2025,True,3-year average change
+Nauru,Bioenergy,0.0,2025,True,3-year average change
+Nauru,Coal,0.0,2025,True,3-year average change
+Nauru,Gas,0.0,2025,True,3-year average change
+Nauru,Hydro,0.0,2025,True,3-year average change
+Nauru,Nuclear,0.0,2025,True,3-year average change
+Nauru,Other fossil,0.04,2025,True,3-year average change
+Nauru,Other renewables,0.0,2025,True,3-year average change
+Nauru,Solar,0.013,2025,True,3-year average change
+Nauru,Wind,0.0,2025,True,3-year average change
+Nepal,Bioenergy,0.0,2025,True,3-year average change
+Nepal,Coal,0.0,2025,True,3-year average change
+Nepal,Gas,0.0,2025,True,3-year average change
+Nepal,Hydro,11.49,2025,True,3-year average change
+Nepal,Nuclear,0.0,2025,True,3-year average change
+Nepal,Other fossil,0.0,2025,True,3-year average change
+Nepal,Other renewables,0.0,2025,True,3-year average change
+Nepal,Solar,0.13,2025,True,3-year average change
+Nepal,Wind,0.01,2025,True,3-year average change
+New Caledonia,Bioenergy,0.0,2025,True,3-year average change
+New Caledonia,Coal,1.14,2025,True,3-year average change
+New Caledonia,Gas,0.0,2025,True,3-year average change
+New Caledonia,Hydro,0.577,2025,True,3-year average change
+New Caledonia,Nuclear,0.0,2025,True,3-year average change
+New Caledonia,Other fossil,1.147,2025,True,3-year average change
+New Caledonia,Other renewables,0.0,2025,True,3-year average change
+New Caledonia,Solar,0.287,2025,True,3-year average change
+New Caledonia,Wind,0.04,2025,True,3-year average change
+Nicaragua,Bioenergy,0.89,2025,True,3-year average change
+Nicaragua,Coal,0.0,2025,True,3-year average change
+Nicaragua,Gas,0.0,2025,True,3-year average change
+Nicaragua,Hydro,0.667,2025,True,3-year average change
+Nicaragua,Nuclear,0.0,2025,True,3-year average change
+Nicaragua,Other fossil,1.833,2025,True,3-year average change
+Nicaragua,Other renewables,0.677,2025,True,3-year average change
+Nicaragua,Solar,0.03,2025,True,3-year average change
+Nicaragua,Wind,0.527,2025,True,3-year average change
+Niger,Bioenergy,0.0,2025,True,3-year average change
+Niger,Coal,0.163,2025,True,3-year average change
+Niger,Gas,0.05,2025,True,3-year average change
+Niger,Hydro,0.0,2025,True,3-year average change
+Niger,Nuclear,0.0,2025,True,3-year average change
+Niger,Other fossil,0.783,2025,True,3-year average change
+Niger,Other renewables,0.0,2025,True,3-year average change
+Niger,Solar,0.033,2025,True,3-year average change
+Niger,Wind,0.0,2025,True,3-year average change
+North Korea,Bioenergy,0.0,2025,True,3-year average change
+North Korea,Coal,9.343,2025,True,3-year average change
+North Korea,Gas,0.0,2025,True,3-year average change
+North Korea,Hydro,17.3,2025,True,3-year average change
+North Korea,Nuclear,0.0,2025,True,3-year average change
+North Korea,Other fossil,0.763,2025,True,3-year average change
+North Korea,Other renewables,0.0,2025,True,3-year average change
+North Korea,Solar,0.183,2025,True,3-year average change
+North Korea,Wind,0.0,2025,True,3-year average change
+Palestine,Bioenergy,0.0,2025,True,3-year average change
+Palestine,Coal,0.0,2025,True,3-year average change
+Palestine,Gas,0.0,2025,True,3-year average change
+Palestine,Hydro,0.0,2025,True,3-year average change
+Palestine,Nuclear,0.0,2025,True,3-year average change
+Palestine,Other fossil,0.57,2025,True,3-year average change
+Palestine,Other renewables,0.0,2025,True,3-year average change
+Palestine,Solar,0.447,2025,True,3-year average change
+Palestine,Wind,0.0,2025,True,3-year average change
+Panama,Bioenergy,0.057,2025,True,3-year average change
+Panama,Coal,0.5,2025,True,3-year average change
+Panama,Gas,3.203,2025,True,3-year average change
+Panama,Hydro,6.727,2025,True,3-year average change
+Panama,Nuclear,0.0,2025,True,3-year average change
+Panama,Other fossil,1.157,2025,True,3-year average change
+Panama,Other renewables,0.0,2025,True,3-year average change
+Panama,Solar,1.123,2025,True,3-year average change
+Panama,Wind,1.103,2025,True,3-year average change
+Papua New Guinea,Bioenergy,0.01,2025,True,3-year average change
+Papua New Guinea,Coal,0.0,2025,True,3-year average change
+Papua New Guinea,Gas,0.927,2025,True,3-year average change
+Papua New Guinea,Hydro,0.997,2025,True,3-year average change
+Papua New Guinea,Nuclear,0.0,2025,True,3-year average change
+Papua New Guinea,Other fossil,2.75,2025,True,3-year average change
+Papua New Guinea,Other renewables,0.1,2025,True,3-year average change
+Papua New Guinea,Solar,0.013,2025,True,3-year average change
+Papua New Guinea,Wind,0.0,2025,True,3-year average change
+Rwanda,Bioenergy,0.0,2025,True,3-year average change
+Rwanda,Coal,0.213,2025,True,3-year average change
+Rwanda,Gas,0.327,2025,True,3-year average change
+Rwanda,Hydro,0.51,2025,True,3-year average change
+Rwanda,Nuclear,0.0,2025,True,3-year average change
+Rwanda,Other fossil,0.083,2025,True,3-year average change
+Rwanda,Other renewables,0.0,2025,True,3-year average change
+Rwanda,Solar,0.04,2025,True,3-year average change
+Rwanda,Wind,0.0,2025,True,3-year average change
+Saint Kitts and Nevis,Bioenergy,0.0,2025,True,3-year average change
+Saint Kitts and Nevis,Coal,0.0,2025,True,3-year average change
+Saint Kitts and Nevis,Gas,0.0,2025,True,3-year average change
+Saint Kitts and Nevis,Hydro,0.0,2025,True,3-year average change
+Saint Kitts and Nevis,Nuclear,0.0,2025,True,3-year average change
+Saint Kitts and Nevis,Other fossil,0.21,2025,True,3-year average change
+Saint Kitts and Nevis,Other renewables,0.0,2025,True,3-year average change
+Saint Kitts and Nevis,Solar,0.013,2025,True,3-year average change
+Saint Kitts and Nevis,Wind,0.01,2025,True,3-year average change
+Saint Lucia,Bioenergy,0.0,2025,True,3-year average change
+Saint Lucia,Coal,0.0,2025,True,3-year average change
+Saint Lucia,Gas,0.0,2025,True,3-year average change
+Saint Lucia,Hydro,0.0,2025,True,3-year average change
+Saint Lucia,Nuclear,0.0,2025,True,3-year average change
+Saint Lucia,Other fossil,0.39,2025,True,3-year average change
+Saint Lucia,Other renewables,0.0,2025,True,3-year average change
+Saint Lucia,Solar,0.01,2025,True,3-year average change
+Saint Lucia,Wind,0.0,2025,True,3-year average change
+Saint Vincent and the Grenadines,Bioenergy,0.0,2025,True,3-year average change
+Saint Vincent and the Grenadines,Coal,0.0,2025,True,3-year average change
+Saint Vincent and the Grenadines,Gas,0.0,2025,True,3-year average change
+Saint Vincent and the Grenadines,Hydro,0.02,2025,True,3-year average change
+Saint Vincent and the Grenadines,Nuclear,0.0,2025,True,3-year average change
+Saint Vincent and the Grenadines,Other fossil,0.133,2025,True,3-year average change
+Saint Vincent and the Grenadines,Other renewables,0.0,2025,True,3-year average change
+Saint Vincent and the Grenadines,Solar,0.0,2025,True,3-year average change
+Saint Vincent and the Grenadines,Wind,0.0,2025,True,3-year average change
+Samoa,Bioenergy,0.01,2025,True,3-year average change
+Samoa,Coal,0.0,2025,True,3-year average change
+Samoa,Gas,0.0,2025,True,3-year average change
+Samoa,Hydro,0.023,2025,True,3-year average change
+Samoa,Nuclear,0.0,2025,True,3-year average change
+Samoa,Other fossil,0.09,2025,True,3-year average change
+Samoa,Other renewables,0.0,2025,True,3-year average change
+Samoa,Solar,0.033,2025,True,3-year average change
+Samoa,Wind,0.0,2025,True,3-year average change
+Saudi Arabia,Bioenergy,0.0,2025,True,3-year average change
+Saudi Arabia,Coal,0.0,2025,True,3-year average change
+Saudi Arabia,Gas,303.277,2025,True,3-year average change
+Saudi Arabia,Nuclear,0.0,2025,True,3-year average change
+Saudi Arabia,Other fossil,159.167,2025,True,3-year average change
+Saudi Arabia,Solar,10.643,2025,True,3-year average change
+Saudi Arabia,Wind,2.117,2025,True,3-year average change
+Senegal,Bioenergy,0.113,2025,True,3-year average change
+Senegal,Coal,0.0,2025,True,3-year average change
+Senegal,Gas,0.02,2025,True,3-year average change
+Senegal,Hydro,0.31,2025,True,3-year average change
+Senegal,Nuclear,0.0,2025,True,3-year average change
+Senegal,Other fossil,6.37,2025,True,3-year average change
+Senegal,Other renewables,0.0,2025,True,3-year average change
+Senegal,Solar,0.727,2025,True,3-year average change
+Senegal,Wind,0.413,2025,True,3-year average change
+Seychelles,Bioenergy,0.0,2025,True,3-year average change
+Seychelles,Coal,0.0,2025,True,3-year average change
+Seychelles,Gas,0.0,2025,True,3-year average change
+Seychelles,Hydro,0.0,2025,True,3-year average change
+Seychelles,Nuclear,0.0,2025,True,3-year average change
+Seychelles,Other fossil,0.533,2025,True,3-year average change
+Seychelles,Other renewables,0.0,2025,True,3-year average change
+Seychelles,Solar,0.097,2025,True,3-year average change
+Seychelles,Wind,0.01,2025,True,3-year average change
+Sierra Leone,Bioenergy,0.0,2025,True,3-year average change
+Sierra Leone,Coal,0.0,2025,True,3-year average change
+Sierra Leone,Gas,0.0,2025,True,3-year average change
+Sierra Leone,Hydro,0.18,2025,True,3-year average change
+Sierra Leone,Nuclear,0.0,2025,True,3-year average change
+Sierra Leone,Other fossil,0.01,2025,True,3-year average change
+Sierra Leone,Other renewables,0.0,2025,True,3-year average change
+Sierra Leone,Solar,0.023,2025,True,3-year average change
+Sierra Leone,Wind,0.0,2025,True,3-year average change
+Solomon Islands,Bioenergy,0.0,2025,True,3-year average change
+Solomon Islands,Coal,0.0,2025,True,3-year average change
+Solomon Islands,Gas,0.0,2025,True,3-year average change
+Solomon Islands,Hydro,0.0,2025,True,3-year average change
+Solomon Islands,Nuclear,0.0,2025,True,3-year average change
+Solomon Islands,Other fossil,0.1,2025,True,3-year average change
+Solomon Islands,Other renewables,0.0,2025,True,3-year average change
+Solomon Islands,Solar,0.013,2025,True,3-year average change
+Solomon Islands,Wind,0.0,2025,True,3-year average change
+Somalia,Bioenergy,0.0,2025,True,3-year average change
+Somalia,Coal,0.0,2025,True,3-year average change
+Somalia,Gas,0.0,2025,True,3-year average change
+Somalia,Hydro,0.0,2025,True,3-year average change
+Somalia,Nuclear,0.0,2025,True,3-year average change
+Somalia,Other fossil,0.34,2025,True,3-year average change
+Somalia,Other renewables,0.0,2025,True,3-year average change
+Somalia,Solar,0.097,2025,True,3-year average change
+Somalia,Wind,0.01,2025,True,3-year average change
+South Sudan,Bioenergy,0.0,2025,True,3-year average change
+South Sudan,Coal,0.0,2025,True,3-year average change
+South Sudan,Gas,0.0,2025,True,3-year average change
+South Sudan,Hydro,0.0,2025,True,3-year average change
+South Sudan,Nuclear,0.0,2025,True,3-year average change
+South Sudan,Other fossil,0.547,2025,True,3-year average change
+South Sudan,Other renewables,0.0,2025,True,3-year average change
+South Sudan,Solar,0.01,2025,True,3-year average change
+South Sudan,Wind,0.0,2025,True,3-year average change
+Sudan,Bioenergy,0.11,2025,True,3-year average change
+Sudan,Coal,0.0,2025,True,3-year average change
+Sudan,Gas,0.0,2025,True,3-year average change
+Sudan,Hydro,11.683,2025,True,3-year average change
+Sudan,Nuclear,0.0,2025,True,3-year average change
+Sudan,Other fossil,1.797,2025,True,3-year average change
+Sudan,Other renewables,0.0,2025,True,3-year average change
+Sudan,Solar,0.203,2025,True,3-year average change
+Sudan,Wind,0.0,2025,True,3-year average change
+Suriname,Bioenergy,0.01,2025,True,3-year average change
+Suriname,Coal,0.0,2025,True,3-year average change
+Suriname,Gas,0.02,2025,True,3-year average change
+Suriname,Hydro,0.87,2025,True,3-year average change
+Suriname,Nuclear,0.0,2025,True,3-year average change
+Suriname,Other fossil,0.713,2025,True,3-year average change
+Suriname,Other renewables,0.0,2025,True,3-year average change
+Suriname,Solar,0.01,2025,True,3-year average change
+Suriname,Wind,0.0,2025,True,3-year average change
+Syria,Bioenergy,0.03,2025,True,3-year average change
+Syria,Coal,0.0,2025,True,3-year average change
+Syria,Gas,14.193,2025,True,3-year average change
+Syria,Hydro,0.75,2025,True,3-year average change
+Syria,Nuclear,0.0,2025,True,3-year average change
+Syria,Other fossil,10.85,2025,True,3-year average change
+Syria,Other renewables,0.0,2025,True,3-year average change
+Syria,Solar,0.113,2025,True,3-year average change
+Syria,Wind,0.0,2025,True,3-year average change
+Tanzania,Bioenergy,0.07,2025,True,3-year average change
+Tanzania,Coal,0.0,2025,True,3-year average change
+Tanzania,Gas,5.613,2025,True,3-year average change
+Tanzania,Hydro,2.703,2025,True,3-year average change
+Tanzania,Nuclear,0.0,2025,True,3-year average change
+Tanzania,Other fossil,0.473,2025,True,3-year average change
+Tanzania,Other renewables,0.0,2025,True,3-year average change
+Tanzania,Solar,0.043,2025,True,3-year average change
+Tanzania,Wind,0.0,2025,True,3-year average change
+Togo,Bioenergy,0.0,2025,True,3-year average change
+Togo,Coal,0.0,2025,True,3-year average change
+Togo,Gas,0.507,2025,True,3-year average change
+Togo,Hydro,0.077,2025,True,3-year average change
+Togo,Nuclear,0.0,2025,True,3-year average change
+Togo,Other fossil,0.0,2025,True,3-year average change
+Togo,Other renewables,0.0,2025,True,3-year average change
+Togo,Solar,0.15,2025,True,3-year average change
+Togo,Wind,0.0,2025,True,3-year average change
+Tonga,Bioenergy,0.0,2025,True,3-year average change
+Tonga,Coal,0.0,2025,True,3-year average change
+Tonga,Gas,0.0,2025,True,3-year average change
+Tonga,Hydro,0.0,2025,True,3-year average change
+Tonga,Nuclear,0.0,2025,True,3-year average change
+Tonga,Other fossil,0.06,2025,True,3-year average change
+Tonga,Other renewables,0.0,2025,True,3-year average change
+Tonga,Solar,0.01,2025,True,3-year average change
+Tonga,Wind,0.0,2025,True,3-year average change
+Trinidad and Tobago,Bioenergy,0.0,2025,True,3-year average change
+Trinidad and Tobago,Coal,0.0,2025,True,3-year average change
+Trinidad and Tobago,Gas,9.593,2025,True,3-year average change
+Trinidad and Tobago,Hydro,0.0,2025,True,3-year average change
+Trinidad and Tobago,Nuclear,0.0,2025,True,3-year average change
+Trinidad and Tobago,Other fossil,0.04,2025,True,3-year average change
+Trinidad and Tobago,Other renewables,0.0,2025,True,3-year average change
+Trinidad and Tobago,Solar,0.01,2025,True,3-year average change
+Trinidad and Tobago,Wind,0.0,2025,True,3-year average change
+Turkmenistan,Bioenergy,0.0,2025,True,3-year average change
+Turkmenistan,Coal,0.0,2025,True,3-year average change
+Turkmenistan,Gas,34.537,2025,True,3-year average change
+Turkmenistan,Hydro,0.01,2025,True,3-year average change
+Turkmenistan,Nuclear,0.0,2025,True,3-year average change
+Turkmenistan,Other fossil,0.0,2025,True,3-year average change
+Turkmenistan,Other renewables,0.0,2025,True,3-year average change
+Turkmenistan,Solar,0.0,2025,True,3-year average change
+Turkmenistan,Wind,0.0,2025,True,3-year average change
+Turks and Caicos Islands,Bioenergy,0.0,2025,True,3-year average change
+Turks and Caicos Islands,Coal,0.0,2025,True,3-year average change
+Turks and Caicos Islands,Gas,0.0,2025,True,3-year average change
+Turks and Caicos Islands,Hydro,0.0,2025,True,3-year average change
+Turks and Caicos Islands,Nuclear,0.0,2025,True,3-year average change
+Turks and Caicos Islands,Other fossil,0.26,2025,True,3-year average change
+Turks and Caicos Islands,Other renewables,0.0,2025,True,3-year average change
+Turks and Caicos Islands,Solar,0.013,2025,True,3-year average change
+Turks and Caicos Islands,Wind,0.0,2025,True,3-year average change
+Uganda,Bioenergy,0.503,2025,True,3-year average change
+Uganda,Coal,0.0,2025,True,3-year average change
+Uganda,Gas,0.0,2025,True,3-year average change
+Uganda,Hydro,5.12,2025,True,3-year average change
+Uganda,Nuclear,0.0,2025,True,3-year average change
+Uganda,Other fossil,0.183,2025,True,3-year average change
+Uganda,Other renewables,0.0,2025,True,3-year average change
+Uganda,Solar,0.183,2025,True,3-year average change
+Uganda,Wind,0.0,2025,True,3-year average change
+United Arab Emirates,Bioenergy,0.28,2025,True,3-year average change
+United Arab Emirates,Coal,0.0,2025,True,3-year average change
+United Arab Emirates,Gas,118.267,2025,True,3-year average change
+United Arab Emirates,Nuclear,50.657,2025,True,3-year average change
+United Arab Emirates,Other fossil,0.0,2025,True,3-year average change
+United Arab Emirates,Solar,18.197,2025,True,3-year average change
+United Arab Emirates,Wind,0.267,2025,True,3-year average change
+Venezuela,Bioenergy,0.0,2025,True,3-year average change
+Venezuela,Coal,0.0,2025,True,3-year average change
+Venezuela,Gas,0.873,2025,True,3-year average change
+Venezuela,Hydro,75.44,2025,True,3-year average change
+Venezuela,Nuclear,0.0,2025,True,3-year average change
+Venezuela,Other fossil,2.853,2025,True,3-year average change
+Venezuela,Other renewables,0.0,2025,True,3-year average change
+Venezuela,Solar,0.01,2025,True,3-year average change
+Venezuela,Wind,0.02,2025,True,3-year average change
+Yemen,Bioenergy,0.0,2025,True,3-year average change
+Yemen,Coal,0.0,2025,True,3-year average change
+Yemen,Gas,0.0,2025,True,3-year average change
+Yemen,Hydro,0.0,2025,True,3-year average change
+Yemen,Nuclear,0.0,2025,True,3-year average change
+Yemen,Other fossil,5.537,2025,True,3-year average change
+Yemen,Other renewables,0.0,2025,True,3-year average change
+Yemen,Solar,0.62,2025,True,3-year average change
+Yemen,Wind,0.0,2025,True,3-year average change
+Zambia,Bioenergy,0.08,2025,True,3-year average change
+Zambia,Coal,2.407,2025,True,3-year average change
+Zambia,Gas,0.0,2025,True,3-year average change
+Zambia,Hydro,17.31,2025,True,3-year average change
+Zambia,Nuclear,0.0,2025,True,3-year average change
+Zambia,Other fossil,0.413,2025,True,3-year average change
+Zambia,Other renewables,0.0,2025,True,3-year average change
+Zambia,Solar,0.177,2025,True,3-year average change
+Zambia,Wind,0.0,2025,True,3-year average change
+Zimbabwe,Bioenergy,0.123,2025,True,3-year average change
+Zimbabwe,Coal,5.03,2025,True,3-year average change
+Zimbabwe,Gas,0.0,2025,True,3-year average change
+Zimbabwe,Hydro,5.623,2025,True,3-year average change
+Zimbabwe,Nuclear,0.0,2025,True,3-year average change
+Zimbabwe,Other fossil,0.0,2025,True,3-year average change
+Zimbabwe,Other renewables,0.0,2025,True,3-year average change
+Zimbabwe,Solar,0.047,2025,True,3-year average change
+Zimbabwe,Wind,0.0,2025,True,3-year average change

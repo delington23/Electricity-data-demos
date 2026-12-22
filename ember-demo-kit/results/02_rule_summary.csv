@@ -1,0 +1,9 @@
+rule,level,tested,exceptions
+Duplicate rows,FAIL,47479,0
+Negative generation,FAIL,47479,0
+Fuels do not sum to total,FAIL,5439,0
+Demand does not balance,FAIL,5413,0
+Negative carbon intensity,FAIL,5413,0
+Very high carbon intensity,REVIEW,5413,48
+Gap in years,REVIEW,5413,0
+Large jump in one year,REVIEW,45352,75
