@@ -1,6 +1,6 @@
 # Electricity data demos
 
-Seven small, runnable demos of an energy data analyst's work, from ingesting data to a published map.
+Eight small, runnable demos of an energy data analyst's work, from ingesting data to a published map.
 They use real electricity data by country, 2000 to 2025.
 
 | # | Demo | Question it answers |
@@ -12,6 +12,7 @@ They use real electricity data by country, 2000 to 2025.
 | 5 | Estimate missing | How do I fill late reporters, and how wrong could I be? |
 | 6 | SQL | Can I answer the same kind of question in SQL? |
 | 7 | Map | Where is electricity most carbon-intensive? |
+| 8 | Check against official | Does the UK data agree with government statistics? |
 
 ## Run it on GitHub (nothing to install)
 
@@ -63,6 +64,9 @@ For the live API, first run `set EMBER_API_KEY=your-key` in the same Command Pro
   27 April 2026, trimmed to 16 columns and to 2000 onwards.
 - [Ember API](https://ember-energy.org/data/api) and
   [methodology](https://files.ember-energy.org/public-downloads/ember_electricity_data_methodology.pdf).
+- UK official figures: Digest of UK Energy Statistics and related government articles, typed by hand from the
+  documents linked in `data/snapshot/uk_official.csv` (Open Government Licence v3.0). Each year uses the edition that
+  first reported it, so later revisions are not included.
 - Boundaries: [Natural Earth](https://www.naturalearthdata.com/) (public domain).
 
 Built with AI coding assistance. The checks in `tests/` run on every push.
