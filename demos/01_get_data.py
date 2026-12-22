@@ -96,17 +96,24 @@ def from_api(key, first_year, last_year):
     demand = fetch_all("electricity-demand", key, first_year, last_year)
     intensity = fetch_all("carbon-intensity", key, first_year, last_year)
     keys = ["entity", "code", "is_aggregate", "year"]
-    for table in (gen, demand, intensity):
+
+    def tidy(table):
+        table = table.rename(columns={"entity_code": "code", "is_aggregate_entity": "is_aggregate"})
         table["year"] = table["date"].astype(str).str[:4].astype(int)
-        table.rename(columns={"entity_code": "code",
-                              "is_aggregate_entity": "is_aggregate"}, inplace=True)
+        return table
+
+    gen, demand, intensity = tidy(gen), tidy(demand), tidy(intensity)
 
     names = {fuel.lower(): fuel for fuel in FUELS}
     series = gen["series"].str.strip().str.lower()
     is_fuel = series.isin(names)
-    unknown = sorted(set(gen.loc[~is_fuel & ~gen["is_aggregate_series"].astype(bool), "series"]))
+    # Ember lists net imports beside the fuels, but trade is not generation.
+    # Keep it apart so it never inflates a country's total.
+    is_imports = series == "net imports"
+    unknown = sorted(set(gen.loc[~is_fuel & ~is_imports & ~gen["is_aggregate_series"].astype(bool), "series"]))
     if unknown:
-        raise SystemExit(f"New fuel names from the API, add them to FUELS: {unknown}")
+        raise SystemExit(f"The API sent series this script does not know: {unknown}. "
+                         "Decide whether each is a fuel before adding it to FUELS.")
     generation = gen[is_fuel].copy()
     generation["fuel"] = series[is_fuel].map(names)
     generation = generation.rename(columns={"generation_twh": "twh"})[keys + ["fuel", "twh"]]
@@ -114,15 +121,16 @@ def from_api(key, first_year, last_year):
 
     published = gen[series == "total generation"][keys + ["generation_twh"]]
     if published.empty:                       # no published total: add up the fuels
+        print("Note: no published total found, so the fuels-sum-to-total check proves nothing here")
         published = (generation.groupby(keys, dropna=False)["twh"].sum()
                      .rename("generation_twh").reset_index())
+    imports = gen[is_imports].rename(columns={"generation_twh": "net_imports_twh"})
     totals = (published
+              .merge(imports[["entity", "year", "net_imports_twh"]], on=["entity", "year"], how="left")
               .merge(demand[["entity", "year", "demand_twh"]], on=["entity", "year"], how="left")
               .merge(intensity[["entity", "year", "emissions_intensity_gco2_per_kwh"]],
                      on=["entity", "year"], how="left")
               .rename(columns={"emissions_intensity_gco2_per_kwh": "gco2_per_kwh"}))
-    # The API has no net imports field, so leave it empty rather than invent it.
-    totals["net_imports_twh"] = float("nan")
     return generation, totals
 
 
