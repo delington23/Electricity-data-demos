@@ -85,7 +85,7 @@ def fake_api(url, params, timeout):
             return {**base, "series": name, "is_aggregate_series": agg, "generation_twh": twh,
                     "share_of_generation_pct": 0}
         return Reply([g("Gas", 60.0), g("Wind", 40.0), g("Clean", 40.0, True),
-                      g("Total generation", 100.0, True)])
+                      g("Total generation", 100.0, True), g("Net imports", 10.0)])
     if "demand" in url:
         return Reply([{**base, "demand_twh": 110.0, "demand_kwh_per_capita": 1}])
     return Reply([{**base, "emissions_intensity_gco2_per_kwh": 250.0}])
@@ -99,8 +99,21 @@ def test_api_route_gives_the_same_tables(monkeypatch, tmp_path, real):
     assert set(totals.columns) == set(real[1].columns)
     assert sorted(generation["fuel"].unique()) == ["Gas", "Wind"]     # aggregates dropped
     assert totals["generation_twh"].tolist() == [100.0, 100.0]
+    assert totals["net_imports_twh"].tolist() == [10.0, 10.0]         # kept, but not as a fuel
     summary, _ = validate.check(generation, totals)
     assert summary.loc[summary["level"] == "FAIL", "exceptions"].sum() == 0
+
+
+def test_unknown_series_stops_the_run(monkeypatch, tmp_path):
+    def surprise(url, params, timeout):
+        reply = fake_api(url, params, timeout)
+        if "generation" in url:
+            reply.rows[0]["series"] = "Fusion"
+        return reply
+    monkeypatch.setattr(get_data.requests, "get", surprise)
+    monkeypatch.setattr(get_data, "RAW", tmp_path)
+    with pytest.raises(SystemExit, match="Fusion"):
+        get_data.from_api("fake", 2024, 2024)
 
 
 def test_missing_rows_stop_the_run(monkeypatch):
