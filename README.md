@@ -1,7 +1,23 @@
 # Electricity data demos
 
-Eight small, runnable demos of an energy data analyst's work, from ingesting data to a published map.
-They use real electricity data by country, 2000 to 2025.
+Eight small, runnable demos that take electricity data from an API to a checked, published result.
+They use real data by country, 2000 to 2025.
+
+By Bamidele Ezekiel Adeyemi, GIS and data analyst.
+
+![Bar chart of yearly growth in world electricity demand and clean power. Clean power grew faster than demand in 2025.](results/04_growth_world.png)
+
+## What the saved data shows
+
+- **Clean power grew faster than demand in 2025:** up 883 TWh, against 842 TWh for demand (demo 4).
+- **2025 is incomplete:** 91 countries have reported, against 214 in 2022, so country totals for the two years
+  cannot be compared (demo 2).
+- **186 values are identical to the year before,** which can mean an estimate was carried forward (demo 2).
+- **UK figures agree with government statistics** within 2 TWh for 2022 to 2025 (demo 8).
+
+These come from the saved April 2026 data. A live API run can give different figures.
+
+## The demos
 
 | # | Demo | Question it answers |
 |---|---|---|
@@ -31,7 +47,7 @@ Never put the key in a file.
 ## Run it on Windows
 
 ```
-cd "path\to\ember-demo-kit"
+cd "path\to\Electricity-data-demos"
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
@@ -57,6 +73,16 @@ For the live API, first run `set EMBER_API_KEY=your-key` in the same Command Pro
   separately and used only to check that demand = generation + net imports.
 - The 1:110m boundaries leave out many small countries. Demo 7 lists them in `07_not_on_map.csv`.
 
+## What is in each folder
+
+| Folder | Contents |
+|---|---|
+| `demos` | The eight scripts, and `run.py` to run them |
+| `data/snapshot` | The saved data, so everything runs without an API key |
+| `results` | Output from the saved data |
+| `tests` | Tests that plant errors and confirm the checks catch them |
+| `practice` | A data-cleaning exercise with a worked solution |
+
 ## Sources
 
 - Electricity data: Ember and the Energy Institute, processed by
@@ -69,4 +95,4 @@ For the live API, first run `set EMBER_API_KEY=your-key` in the same Command Pro
   first reported it, so later revisions are not included.
 - Boundaries: [Natural Earth](https://www.naturalearthdata.com/) (public domain).
 
-Built with AI coding assistance. The checks in `tests/` run on every push.
+Built with Claude, an AI coding assistant. The tests in `tests/` run on every push.
