@@ -1,7 +1,5 @@
 """Demo 4 - Analysis and one clear chart.
 
-Job duty: produce analysis and trend insights for reports and social content.
-
 Question: did clean power grow faster than demand?
 """
 import matplotlib

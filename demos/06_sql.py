@@ -1,7 +1,5 @@
 """Demo 6 - The same questions in SQL.
 
-Nice-to-have: SQL or cloud data tools such as BigQuery.
-
 DuckDB runs SQL on CSV files with no server. The window functions here also
 work in PostgreSQL and BigQuery.
 """

@@ -1,4 +1,4 @@
-"""Demo 7 - Put it on a map. Your GIS advantage.
+"""Demo 7 - Put it on a map.
 
 Joins carbon intensity to country boundaries, reports what did not match,
 and writes a PNG and a GeoPackage you can open in QGIS.

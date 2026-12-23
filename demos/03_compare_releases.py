@@ -1,7 +1,5 @@
 """Demo 3 - Reconcile two versions of the same dataset.
 
-Job duty: maintain datasets after release.
-
 Compares the July 2025 and April 2026 releases in data/snapshot/. The same
 country and year can change between releases. This finds the changes that
 matter and shows which fuel caused each one.

@@ -1,7 +1,5 @@
 """Demo 5 - Estimate missing data, and prove how good the estimate is.
 
-Job duty: develop new methods. Nice-to-have: forecasting, statistical modelling.
-
 Many countries report late. This tests three simple estimates on years where
 the answer is known, picks the best one, then fills the latest year.
 """

@@ -1,7 +1,5 @@
 """Demo 8 - Check against an independent source.
 
-Job duty: validate data from multiple sources.
-
 Demo 2 asks "does the data agree with itself?". This asks "does it agree with
 someone else?". Generation, net imports and demand for the UK are compared with
 the government's Digest of UK Energy Statistics (DUKES).

@@ -1,7 +1,5 @@
 """Demo 1 - Source and ingest.
 
-Job duty: find and assess sources, build data pipelines.
-
   python demos/01_get_data.py                 real data saved in this repo, no key needed
   python demos/01_get_data.py --source api    live Ember API (needs EMBER_API_KEY)
 
