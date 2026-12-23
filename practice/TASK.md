@@ -1,7 +1,7 @@
 # Practice data task (90 minutes)
 
-This is my own practice exercise. It is **not** Ember's test, and Ember has not said there will be one.
-The figures are real, but errors were planted in both files.
+A self-set exercise in cleaning and reconciling two sources. The figures are real, but errors were
+planted in both files on purpose.
 
 **Files:** `source_a.csv` and `source_b.csv`: electricity generation for six countries, 2019 to 2024.
 
