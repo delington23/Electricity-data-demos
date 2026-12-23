@@ -79,7 +79,14 @@ def check(generation, totals):
     add("Large jump in one year", "REVIEW", bad,
         bad["fuel"] + " " + bad["before"].round(1).astype(str) + " to "
         + bad["twh"].round(1).astype(str) + " TWh", len(g))
-
+   
+  
+    # 8. Exactly the same value two years running: possibly last year's figure
+    #    copied forward because the new one had not arrived.
+    bad = g[(g["twh"] == g["before"]) & (g["twh"] >= 1)]
+    add("Same value as last year", "REVIEW", bad,
+        bad["fuel"] + " " + bad["twh"].astype(str) + " TWh in both years", len(g))
+  
     return pd.DataFrame(summary), pd.concat(found, ignore_index=True)
 
 
