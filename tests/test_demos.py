@@ -67,6 +67,15 @@ def test_small_revisions_are_ignored():
     assert releases.compare(old, new)[1]["entity"].tolist() == ["B"]
 
 
+def test_blank_fuel_is_not_treated_as_zero():
+    """A fuel missing from the old release must not look like a huge increase."""
+    old = pd.DataFrame({"entity": "A", "year": 2024, "fuel": ["Hydro"], "twh": [5.0]})
+    new = pd.DataFrame({"entity": "A", "year": 2024, "fuel": ["Hydro", "Gas"], "twh": [6.0, 80.0]})
+    rows = pd.DataFrame({"entity": ["A"], "year": [2024], "change_twh": [-20.0]})
+    out = releases.main_fuel(old, new, rows).iloc[0]
+    assert pd.isna(out["fuel"]) and out["note"] == "fuel detail missing in one release"
+
+
 def uk_official():
     return pd.read_csv(ROOT / "data" / "snapshot" / "uk_official.csv")
 
