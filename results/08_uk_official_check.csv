@@ -1,0 +1,13 @@
+year,measure,official,dataset,gap,result
+2022,generation_twh,325.0,324.58,-0.42,agrees
+2023,generation_twh,292.7,292.53,-0.17,agrees
+2024,generation_twh,285.0,284.16,-0.84,agrees
+2025,generation_twh,293.6,292.31,-1.29,agrees
+2022,net_imports_twh,-5.3,-4.3,1.0,agrees
+2023,net_imports_twh,23.8,23.3,-0.5,agrees
+2024,net_imports_twh,33.4,33.19,-0.21,agrees
+2025,net_imports_twh,29.7,29.07,-0.63,agrees
+2022,demand_twh,,320.28,,no official figure
+2023,demand_twh,316.8,315.83,-0.97,agrees
+2024,demand_twh,319.0,317.35,-1.65,agrees
+2025,demand_twh,323.0,321.38,-1.62,agrees
