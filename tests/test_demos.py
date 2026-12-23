@@ -67,6 +67,17 @@ def test_small_revisions_are_ignored():
     assert releases.compare(old, new)[1]["entity"].tolist() == ["B"]
 
 
+def test_repeated_value_is_flagged(real):
+    generation, totals = real[0].copy(), real[1]
+    uk_gas = (generation["entity"] == "United Kingdom") & (generation["fuel"] == "Gas")
+    value_2019 = generation.loc[uk_gas & (generation["year"] == 2019), "twh"].iloc[0]
+    generation.loc[uk_gas & (generation["year"] == 2020), "twh"] = value_2019
+    before, _ = validate.check(*real)
+    after, _ = validate.check(generation, totals)
+    rule = "Same value as last year"
+    assert count(after, rule) == count(before, rule) + 1
+
+
 def test_blank_fuel_is_not_treated_as_zero():
     """A fuel missing from the old release must not look like a huge increase."""
     old = pd.DataFrame({"entity": "A", "year": 2024, "fuel": ["Hydro"], "twh": [5.0]})
