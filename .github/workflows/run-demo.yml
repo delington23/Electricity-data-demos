@@ -6,7 +6,7 @@ on:
         description: Which demo to run
         type: choice
         default: "all"
-        options: ["all", "1", "2", "3", "4", "5", "6", "7"]
+        options: ["all", "1", "2", "3", "4", "5", "6", "7", "8"]
       source:
         description: Where the data comes from
         type: choice
