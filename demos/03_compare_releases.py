@@ -27,15 +27,24 @@ def compare(old_total, new_total, min_twh=1.0, min_pct=2.0):
 def main_fuel(old_fuel, new_fuel, rows):
     """For each changed row, name the fuel with the biggest change."""
     m = old_fuel.merge(new_fuel, on=KEYS + ["fuel"], suffixes=("_old", "_new"), how="outer")
-    m["fuel_change_twh"] = m["twh_new"].fillna(0) - m["twh_old"].fillna(0)
     m = m.merge(rows[KEYS], on=KEYS)
+    # A blank is not a zero. If a fuel is reported in only one release, its
+    # change is unknown, so no fuel can be blamed for that country and year.
+    m["one_sided"] = m["twh_new"].isna() | m["twh_old"].isna()
+    incomplete = m.groupby(KEYS)["one_sided"].any().rename("incomplete").reset_index()
+    m["fuel_change_twh"] = m["twh_new"] - m["twh_old"]
+    m = m.dropna(subset=["fuel_change_twh"])
     m = m.loc[m.groupby(KEYS)["fuel_change_twh"].apply(lambda s: s.abs().idxmax())]
-    out = rows.merge(m[KEYS + ["fuel", "fuel_change_twh"]], on=KEYS)
+    out = (rows.merge(m[KEYS + ["fuel", "fuel_change_twh"]], on=KEYS, how="left")
+           .merge(incomplete, on=KEYS, how="left"))
+    out["incomplete"] = out["incomplete"].eq(True)
+    out.loc[out["incomplete"], ["fuel", "fuel_change_twh"]] = [None, float("nan")]
     # One fuel moving far more than the total means another fuel moved the other
     # way: a possible reclassification, not new electricity.
     swap = out["fuel_change_twh"].abs() > 2 * out["change_twh"].abs()
     out["note"] = swap.map({True: "possible fuel reclassification", False: ""})
-    return out
+    out.loc[out["incomplete"], "note"] = "fuel detail missing in one release"
+    return out.drop(columns="incomplete")
 
 
 if __name__ == "__main__":
